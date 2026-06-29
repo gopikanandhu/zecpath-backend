@@ -39,7 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'core','rest_framework'
+    'core','rest_framework','accounts'
 ]
 
 MIDDLEWARE = [
@@ -70,7 +70,7 @@ TEMPLATES = [
 ]
 
 WSGI_APPLICATION = 'zecpath_project.wsgi.application'
-
+AUTH_USER_MODEL="accounts.CustomUser"
 
 # Database
 # https://docs.djangoproject.com/en/6.0/ref/settings/#databases

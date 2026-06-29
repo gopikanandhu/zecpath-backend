@@ -1,14 +1,14 @@
 from django.db import models
 from django.contrib.auth.models import User
-
+from django.conf import settings
 
 class Employer(models.Model):
-    user = models.OneToOneField(User, on_delete=models.CASCADE)
+    user = models.OneToOneField(settings.AUTH_USER_MODEL,on_delete=models.CASCADE)
     company_name = models.CharField(max_length=50)
 
 
 class Candidate(models.Model):
-    user = models.OneToOneField(User, on_delete=models.CASCADE)
+    user = models.OneToOneField(settings.AUTH_USER_MODEL,on_delete=models.CASCADE)
     skills = models.TextField()
 
 
